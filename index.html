@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Naheemot Babatunde | Frontend Developer</title>
+  <link rel="stylesheet" href="styles/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">{NBA}</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-socials">
+        <a href="https://github.com/Naheemah-babs" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <!-- <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a> -->
+        <a href="https://www.linkedin.com/in/naheemot-babatunde-87bb4218b/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-text">
+        <p class="hero-greeting">Hi 👋, I'm</p>
+        <h1 class="hero-name gradient-text">Naheemot Babatunde</h1>
+        <p class="hero-role">Frontend Developer &amp; Design Engineer</p>
+        <p class="hero-desc">I design and build beautiful and user-focused web experiences.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <div class="hero-img-border">
+          <img src="assets/my-portrait.jpg" alt="Naheemot Babatunde" class="hero-img" onerror="this.style.background='#ddd';this.removeAttribute('src')"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="tech-stack" id="about">
+    <div class="section-container">
+      <h2 class="section-title">My Tech Stack</h2>
+      <p class="section-sub">Technologies I've been working with recently</p>
+      <div class="tech-grid">
+        <div class="tech-item" title="HTML5">
+          <i class="fab fa-html5" style="color:#E34F26;font-size:3rem;"></i>
+        </div>
+        <div class="tech-item" title="CSS3">
+          <i class="fab fa-css3-alt" style="color:#1572B6;font-size:3rem;"></i>
+        </div>
+        <div class="tech-item" title="JavaScript">
+          <i class="fab fa-js-square" style="color:#F7DF1E;font-size:3rem;"></i>
+        </div>
+        <div class="tech-item" title="React">
+          <i class="fab fa-react" style="color:#61DAFB;font-size:3rem;"></i>
+        </div>
+        <div class="tech-item" title="Bootstrap">
+          <i class="fab fa-bootstrap" style="color:#7952B3;font-size:3rem;"></i>
+        </div>
+        <div class="tech-item" title="Figma">
+          <i class="fab fa-figma" style="color:#F24E1E;font-size:3rem;"></i>
+        </div>
+        <div class="tech-item" title="Tailwind CSS">
+          <!-- Tailwind icon via SVG inline -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 33" width="48" height="48">
+            <path fill="#38BDF8" d="M27 0C19.8 0 15.3 3.6 13.5 10.8c2.7-3.6 5.85-4.95 9.45-4.05 2.054.513 3.522 2.004 5.147 3.653C30.744 12.672 33.578 15.6 40.5 15.6c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C36.756 2.928 33.922 0 27 0zM13.5 15.6C6.3 15.6 1.8 19.2 0 26.4c2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C17.244 28.272 20.078 31.2 27 31.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.513-3.522-2.004-5.147-3.653C23.256 18.528 20.422 15.6 13.5 15.6z"/>
+          </svg>
+        </div>
+        <div class="tech-item" title="Git">
+          <i class="fab fa-git-alt" style="color:#F05032;font-size:3rem;"></i>
+        </div>
+        <div class="tech-item" title="VS Code">
+          <!-- VS Code icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="48" height="48">
+            <path fill="#007ACC" d="M74.9 3.7 50 32.1 25.3 12 3.5 22.9l27.2 27L3.5 76.9 25.3 88 50 67.8l24.9 28.4 21.6-11.3V15L74.9 3.7zm0 72.1L58.5 60l16.4-15.8V75.8z"/>
+          </svg>
+        </div>
+        <div class="tech-item" title="GitHub">
+          <i class="fab fa-github" style="color:#181717;font-size:3rem;"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Things I've built so far</p>
+      <div class="projects-grid">
+
+      
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="assets/moniecheck.png" alt="Project 1" class="project-img" onerror="this.style.background='linear-gradient(135deg,#b993d6,#8ca6db)';this.removeAttribute('src')"/>
+          </div>
+          <div class="project-info">
+            <h3>MonieCheck</h3>
+            <p>SME loan eligibility checker with smart credit scoring, real-time validation, and interactive simulations to help users understand and improve their loan chances.</p>
+            <p class="tech-used"><strong>Tech stack:</strong> HTML, JavaScript, Tailwind CSS, React</p>
+            <div class="project-links">
+              <a href="https://monie-check.vercel.app/"><i class="fas fa-link"></i> Live Preview</a>
+              <a href="https://github.com/Naheemah-babs/MonieCheck"><i class="fab fa-github"></i> View Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="assets/chefai.png" alt="Project 3" class="project-img" onerror="this.style.background='linear-gradient(135deg,#11998e,#38ef7d)';this.removeAttribute('src')"/>
+          </div>
+          <div class="project-info">
+            <h3>Chef Ai</h3>
+            <p>AI-powered recipe generator that creates personalized meal ideas based on available ingredients with a clean, responsive, and interactive interface.</p>
+            <p class="tech-used"><strong>Tech stack:</strong> HTML, JavaScript, CSS, React</p>
+            <div class="project-links">
+              <a href="https://chef-ai-alpha.vercel.app/"><i class="fas fa-link"></i> Live Preview</a>
+              <a href="https://github.com/Naheemah-babs/chef-ai"><i class="fab fa-github"></i> View Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="assets/bankist.png" alt="Project 2" class="project-img" onerror="this.style.background='linear-gradient(135deg,#f7971e,#ffd200)';this.removeAttribute('src')"/>
+          </div>
+          <div class="project-info">
+            <h3>Mini Banking App</h3>
+            <p>This is sample project description random things are here in description. This is sample project lorem ipsum generator for dummy content.</p>
+            <p class="tech-used"><strong>Tech stack:</strong> HTML, JavaScript, React</p>
+            <div class="project-links">
+              <a href=""><i class="fas fa-link"></i> Live Preview</a>
+              <a href="https://github.com/Naheemah-babs/bankist"><i class="fab fa-github"></i> View Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="assets/tenzies.png" alt="Project 4" class="project-img" onerror="this.style.background='linear-gradient(135deg,#fc466b,#3f5efb)';this.removeAttribute('src')"/>
+          </div>
+          <div class="project-info">
+            <h3>Tenzies game</h3>
+            <p>Interactive dice game built with React featuring smooth animations, reusable components, and a fun confetti celebration on win.</p>
+            <p class="tech-used"><strong>Tech stack:</strong> HTML, JavaScript, React</p>
+            <div class="project-links">
+              <a href="https://tenzies-game-2tfn-2l4lm4as1-naheemahbabs-projects.vercel.app/"><i class="fas fa-link"></i> Live Preview</a>
+              <a href="https://github.com/Naheemah-babs/tenzies-game"><i class="fab fa-github"></i> View Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="assets/jadoo.png" alt="Project 5" class="project-img" onerror="this.style.background='linear-gradient(135deg,#8360c3,#2ebf91)';this.removeAttribute('src')"/>
+          </div>
+          <div class="project-info">
+            <h3>Jadoo travel website</h3>
+            <p>Modern travel website showcasing destinations, services, and booking features with responsive design and engaging UI.</p>
+            <p class="tech-used"><strong>Tech stack:</strong> HTML, CSS, JavaScript</p>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-link"></i> Live Preview</a>
+              <a href="#"><i class="fab fa-github"></i> View Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="assets/dashboard.png" alt="Project 6" class="project-img" onerror="this.style.background='linear-gradient(135deg,#c94b4b,#4b134f)';this.removeAttribute('src')"/>
+          </div>
+          <div class="project-info">
+            <h3>POS Dashboard</h3>
+            <p>A dashboard for POS agents to manage daily float, track commissions, monitor transactions, and oversee cash-in and cash-out balances.</p>
+            <p class="tech-used"><strong>Tech stack:</strong> HTML, JavaScript, Tailwind CSS, React</p>
+            <div class="project-links">
+              <a href="#" class="disabled-link"><i class="fas fa-link"></i> Live Preview</a>
+              <a href="#" class="disabled-link"><i class="fab fa-github"></i> View Code</a>
+            </div>
+          </div>
+        </div>
+
+       
+
+        
+
+       
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <!-- <div class="section-container contact-inner">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-sub">Enjoyed my work? Let's work together</p>
+      <p class="contact-label">For any questions please mail me:</p>
+      <a href="mailto:babatundenaheemot@gmail.com" class="contact-email gradient-text">babatundenaheemot@gmail.com</a>
+    </div> -->
+    <section class="contact" id="contact">
+      <div class="contact-container">
+     
+        <!-- Left column: info -->
+        <div class="contact-info">
+          <p class="contact-eyebrow">Get In Touch</p>
+          <h2 class="contact-heading">Let's Work <span class="gradient-text">Together</span></h2>
+          <p class="contact-body">
+            Enjoyed my work? Have a project in mind or just want to say hello?
+            My inbox is always open — I'll get back to you as soon as possible!
+          </p>
+     
+          <ul class="contact-details">
+            <li>
+              <span class="contact-icon-wrap">
+                <i class="fas fa-envelope"></i>
+              </span>
+              <div>
+                <span class="detail-label">Email</span>
+                <a href="mailto:babatundenaheemot@gmail.com" class="detail-value">babatundenaheemot@gmail.com</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon-wrap">
+                <i class="fas fa-phone"></i>
+              </span>
+              <div>
+                <span class="detail-label">Phone</span>
+                <a href="tel:+2349063067956" class="detail-value">+234 906 306 7956</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon-wrap">
+                <i class="fas fa-map-marker-alt"></i>
+              </span>
+              <div>
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Lagos, Nigeria</span>
+              </div>
+            </li>
+          </ul>
+     
+         
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <a href="#" class="nav-logo">{NBA}</a>
+    
+      <div class="contact-socials">
+        <a href="#" aria-label="GitHub" class="social-pill"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="Twitter" class="social-pill"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn" class="social-pill"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Dribbble" class="social-pill"><i class="fab fa-dribbble"></i></a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Naheemot Babatunde. All rights reserved.</p>
+  </footer>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
